@@ -1,7 +1,7 @@
 Package: jaspVisualModeling
 Type: Package
 Title: Visual Modeling Module for JASP
-Version: 0.96.2
+Version: 0.96.2.1
 Date: 2022-10-05
 Author: Dustin Fife
 Website: github.com/dustinfife/flexplot
